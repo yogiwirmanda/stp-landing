@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* Brand colours. Replace these when the company logo colours arrive (spec section 3). */
+@theme static {
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Sora', ui-sans-serif, system-ui, sans-serif;
+
+  --color-navy-800: #131f47;
+  --color-navy-900: #0b1432;
+  --color-navy-950: #070d24;
+
+  --color-electric-50: #eef4ff;
+  --color-electric-100: #dae6ff;
+  --color-electric-200: #bdd3ff;
+  --color-electric-300: #90b6ff;
+  --color-electric-400: #5c8dff;
+  --color-electric-500: #3a6bfb;
+  --color-electric-600: #2450e6;
+  --color-electric-700: #1d3fc4;
+  --color-electric-800: #1e379e;
+  --color-electric-900: #1e337d;
+  --color-electric-950: #17214c;
+}
+
+/* 600 keeps white button text above the 4.5:1 contrast ratio */
+:root {
+  --ui-primary: var(--ui-color-primary-600);
+}
+
+/* keep anchor targets clear of the sticky header */
+html {
+  scroll-padding-top: 4rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: #fff;
+  color: var(--color-slate-700);
+}

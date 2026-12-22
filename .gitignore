@@ -1,0 +1,12 @@
+node_modules
+.nuxt
+.output
+.data
+.nitro
+.cache
+dist
+.env
+*.log
+
+# original screenshots, not for publishing
+source-images
